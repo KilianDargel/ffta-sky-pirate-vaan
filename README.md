@@ -39,7 +39,7 @@ I tried to use placeholders/unused if possible, but there are still some limitat
 While the mod is on:
 
 1. **Penelo replaces the two blonde schoolgirls** in the intro in the real world. You see them in the opening snowball fight
-   and in the ending..
+   and in the ending.
 2. **Llednar looks like Vaan** in his story battles and scenes.
 3. **The man in the ending epilogue** who used to work for Mr. Randell looks like Vaan.
 4. The hidden character **Quin cannot be recruited anymore**. The mission "Missing Prof" offers Vaan instead, every time, and Quin's name reads "Vaan".
@@ -89,7 +89,7 @@ Copy this folder into your mods folder and restart. Or open **System > Mods** in
 this repository (it has to be public for that).
 
 Turn the mod off to get the original slots back. **Units that already joined stay in your save**,
-i.e. play the intro -> use this mod -> deactivate it for a seamless experience.
+i.e. play the intro -> use this mod -> deactivate it for a seamless experience. His name may then read "Quin" (not tested yet).
 
 ## License
 
