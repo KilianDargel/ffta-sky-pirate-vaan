@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3 (unreleased)
+## 0.3 (2026-12-23)
 
 - Penelo fights beside the clan as a guest White Mage (Cure, Cura, Esuna) instead of the White Mage guest; she
   walks over to the clan after the intro. Two clan units besides her.
