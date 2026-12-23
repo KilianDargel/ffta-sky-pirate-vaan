@@ -1,0 +1,22 @@
+{
+ "schema": "ffta-scenes-1",
+ "scenes": {
+  "0171": {
+   "place": 2,
+   "first_event": 173,
+   "battle": 330,
+   "clan_battle": 0,
+   "clan": 0
+  },
+  "0172": {
+   "place": 2,
+   "first_event": 173,
+   "battle": 3,
+   "clan_battle": 0,
+   "clan": 0,
+   "leaders_talk": false,
+   "silent_enemies": true,
+   "clan_fight": false
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "schema": "ffta-text-1",
+ "locale": "fr",
+ "table": "strings/misc_labels",
+ "entries": {
+  "0011": "Sky Pirate"
+ }
+}

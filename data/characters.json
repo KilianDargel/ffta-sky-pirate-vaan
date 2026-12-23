@@ -1,0 +1,25 @@
+{
+ "schema": "ffta-characters-1",
+ "characters": {
+  "0093": {
+   "name": "",
+   "name_entry": 0,
+   "base_job": 78,
+   "job": 78,
+   "second_job": 0,
+   "sprite": 55,
+   "alternate_sprite": 188,
+   "clan_palette": "blue",
+   "clan_own_palette": "none",
+   "enemy_palette": "red",
+   "enemy_own_palette": "none",
+   "portrait": 67,
+   "portrait_palette": 123,
+   "enemy_portrait_palette": 123
+  },
+  "0076": {
+   "base_job": 7,
+   "job": 7
+  }
+ }
+}

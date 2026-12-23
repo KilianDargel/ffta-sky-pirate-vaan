@@ -1,0 +1,8 @@
+{
+ "schema": "ffta-text-1",
+ "locale": "de",
+ "table": "strings/misc_labels",
+ "entries": {
+  "0011": "Himmelspirat"
+ }
+}

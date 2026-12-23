@@ -1,0 +1,863 @@
+{
+ "schema": "ffta-events-1",
+ "event": {
+  "missions": "83 missions",
+  "texts": "mission_lines",
+  "commands": [
+   {
+    "do": "command_51"
+   },
+   {
+    "do": "keep_unit",
+    "place": 0,
+    "unit": 128
+   },
+   {
+    "do": "if_flag",
+    "flag": 548,
+    "label": "vaan"
+   },
+   {
+    "do": "if_flag",
+    "flag": 549,
+    "label": "5"
+   },
+   {
+    "do": "if_flag",
+    "flag": 544,
+    "label": "5"
+   },
+   {
+    "do": "if_flag",
+    "flag": 545,
+    "label": "1"
+   },
+   {
+    "do": "jump",
+    "label": "3"
+   },
+   {
+    "label": "1"
+   },
+   {
+    "do": "if_unit_able",
+    "unit": 128,
+    "label": "2"
+   },
+   {
+    "do": "jump",
+    "label": "5"
+   },
+   {
+    "label": "2"
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "say",
+    "text": 8,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "act",
+    "unit": 128,
+    "action": 5,
+    "value": 0
+   },
+   {
+    "do": "set_status",
+    "unit": 128,
+    "status": 45,
+    "on": 0
+   },
+   {
+    "do": "jump",
+    "label": "5"
+   },
+   {
+    "label": "3"
+   },
+   {
+    "do": "if_unit_able",
+    "unit": 255,
+    "label": "4"
+   },
+   {
+    "do": "jump",
+    "label": "5"
+   },
+   {
+    "label": "4"
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 255,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "wait",
+    "time": 8
+   },
+   {
+    "do": "restore_unit",
+    "unit": 255
+   },
+   {
+    "do": "wait",
+    "time": 45
+   },
+   {
+    "do": "say",
+    "text": 9,
+    "unit": 255,
+    "place": "auto"
+   },
+   {
+    "label": "5"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "if_answer",
+    "label": "7"
+   },
+   {
+    "do": "if_flag",
+    "flag": 64,
+    "label": "7"
+   },
+   {
+    "do": "set_flag",
+    "flag": 589,
+    "value": 0
+   },
+   {
+    "do": "if_kind",
+    "kind": 27,
+    "label": "6"
+   },
+   {
+    "do": "if_kind",
+    "kind": 28,
+    "label": "6"
+   },
+   {
+    "do": "if_kind",
+    "kind": 29,
+    "label": "6"
+   },
+   {
+    "do": "jump",
+    "label": "7"
+   },
+   {
+    "label": "6"
+   },
+   {
+    "do": "set_flag",
+    "flag": 589,
+    "value": 1
+   },
+   {
+    "label": "7"
+   },
+   {
+    "do": "change_state",
+    "state": 6
+   },
+   {
+    "do": "if_flag",
+    "flag": 589,
+    "label": "8"
+   },
+   {
+    "do": "jump",
+    "label": "22"
+   },
+   {
+    "label": "8"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 10,
+    "value": 0,
+    "label": "9"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 10,
+    "value": 7,
+    "label": "9"
+   },
+   {
+    "do": "jump",
+    "label": "10"
+   },
+   {
+    "label": "9"
+   },
+   {
+    "do": "if_health_above",
+    "unit": 10,
+    "health": 0,
+    "label": "10"
+   },
+   {
+    "do": "restore_unit",
+    "unit": 10
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 10,
+    "kind": 0,
+    "time": 2
+   },
+   {
+    "do": "say",
+    "text": 244,
+    "unit": 10,
+    "place": "auto"
+   },
+   {
+    "do": "command_57"
+   },
+   {
+    "do": "aim_effect",
+    "unit": 10
+   },
+   {
+    "do": "start_effect",
+    "effect": 49
+   },
+   {
+    "do": "wait_effect"
+   },
+   {
+    "do": "command_58"
+   },
+   {
+    "do": "command_37",
+    "unit": 10
+   },
+   {
+    "do": "remove_unit",
+    "unit": 10
+   },
+   {
+    "do": "set_flag",
+    "flag": 600,
+    "value": 0
+   },
+   {
+    "label": "10"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 9,
+    "value": 0,
+    "label": "11"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 9,
+    "value": 7,
+    "label": "11"
+   },
+   {
+    "do": "jump",
+    "label": "12"
+   },
+   {
+    "label": "11"
+   },
+   {
+    "do": "if_health_above",
+    "unit": 9,
+    "health": 0,
+    "label": "12"
+   },
+   {
+    "do": "restore_unit",
+    "unit": 9
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 9,
+    "kind": 0,
+    "time": 2
+   },
+   {
+    "do": "say",
+    "text": 245,
+    "unit": 9,
+    "place": "auto"
+   },
+   {
+    "do": "command_57"
+   },
+   {
+    "do": "aim_effect",
+    "unit": 9
+   },
+   {
+    "do": "start_effect",
+    "effect": 49
+   },
+   {
+    "do": "wait_effect"
+   },
+   {
+    "do": "command_58"
+   },
+   {
+    "do": "command_37",
+    "unit": 9
+   },
+   {
+    "do": "remove_unit",
+    "unit": 9
+   },
+   {
+    "do": "set_flag",
+    "flag": 601,
+    "value": 0
+   },
+   {
+    "label": "12"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 4,
+    "value": 0,
+    "label": "13"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 4,
+    "value": 7,
+    "label": "13"
+   },
+   {
+    "do": "jump",
+    "label": "14"
+   },
+   {
+    "label": "13"
+   },
+   {
+    "do": "if_health_above",
+    "unit": 4,
+    "health": 0,
+    "label": "14"
+   },
+   {
+    "do": "restore_unit",
+    "unit": 4
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 4,
+    "kind": 0,
+    "time": 2
+   },
+   {
+    "do": "say",
+    "text": 246,
+    "unit": 4,
+    "place": "auto"
+   },
+   {
+    "do": "command_57"
+   },
+   {
+    "do": "aim_effect",
+    "unit": 4
+   },
+   {
+    "do": "start_effect",
+    "effect": 49
+   },
+   {
+    "do": "wait_effect"
+   },
+   {
+    "do": "command_58"
+   },
+   {
+    "do": "command_37",
+    "unit": 4
+   },
+   {
+    "do": "remove_unit",
+    "unit": 4
+   },
+   {
+    "do": "set_flag",
+    "flag": 602,
+    "value": 0
+   },
+   {
+    "label": "14"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 12,
+    "value": 0,
+    "label": "15"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 12,
+    "value": 7,
+    "label": "15"
+   },
+   {
+    "do": "jump",
+    "label": "16"
+   },
+   {
+    "label": "15"
+   },
+   {
+    "do": "if_health_above",
+    "unit": 12,
+    "health": 0,
+    "label": "16"
+   },
+   {
+    "do": "restore_unit",
+    "unit": 12
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 12,
+    "kind": 0,
+    "time": 2
+   },
+   {
+    "do": "say",
+    "text": 247,
+    "unit": 12,
+    "place": "auto"
+   },
+   {
+    "do": "command_57"
+   },
+   {
+    "do": "aim_effect",
+    "unit": 12
+   },
+   {
+    "do": "start_effect",
+    "effect": 49
+   },
+   {
+    "do": "wait_effect"
+   },
+   {
+    "do": "command_58"
+   },
+   {
+    "do": "command_37",
+    "unit": 12
+   },
+   {
+    "do": "remove_unit",
+    "unit": 12
+   },
+   {
+    "do": "set_flag",
+    "flag": 603,
+    "value": 0
+   },
+   {
+    "label": "16"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 94,
+    "value": 0,
+    "label": "17"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 94,
+    "value": 7,
+    "label": "17"
+   },
+   {
+    "do": "jump",
+    "label": "18"
+   },
+   {
+    "label": "17"
+   },
+   {
+    "do": "if_health_above",
+    "unit": 94,
+    "health": 0,
+    "label": "18"
+   },
+   {
+    "do": "restore_unit",
+    "unit": 94
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 94,
+    "kind": 0,
+    "time": 2
+   },
+   {
+    "do": "say",
+    "text": 248,
+    "unit": 94,
+    "place": "auto"
+   },
+   {
+    "do": "command_57"
+   },
+   {
+    "do": "aim_effect",
+    "unit": 94
+   },
+   {
+    "do": "start_effect",
+    "effect": 49
+   },
+   {
+    "do": "wait_effect"
+   },
+   {
+    "do": "command_58"
+   },
+   {
+    "do": "command_37",
+    "unit": 94
+   },
+   {
+    "do": "remove_unit",
+    "unit": 94
+   },
+   {
+    "do": "set_flag",
+    "flag": 604,
+    "value": 0
+   },
+   {
+    "label": "18"
+   },
+   {
+    "do": "if_flag",
+    "flag": 599,
+    "label": "19"
+   },
+   {
+    "do": "jump",
+    "label": "21"
+   },
+   {
+    "label": "19"
+   },
+   {
+    "do": "set_flag",
+    "flag": 599,
+    "value": 0
+   },
+   {
+    "do": "if_health_above",
+    "unit": 8,
+    "health": 0,
+    "label": "21"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 8,
+    "kind": 3,
+    "time": 32
+   },
+   {
+    "do": "say",
+    "text": 241,
+    "unit": 8,
+    "place": "auto"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 2,
+    "value": 0,
+    "label": "20"
+   },
+   {
+    "do": "if_unit_flag",
+    "unit": 2,
+    "value": 7,
+    "label": "20"
+   },
+   {
+    "do": "jump",
+    "label": "21"
+   },
+   {
+    "label": "20"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "restore_unit",
+    "unit": 2
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 2,
+    "kind": 3,
+    "time": 32
+   },
+   {
+    "do": "turn_to",
+    "unit": 2,
+    "other": 8
+   },
+   {
+    "do": "say",
+    "text": 242,
+    "unit": 2,
+    "place": "auto"
+   },
+   {
+    "do": "command_60"
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 2,
+    "kind": 3,
+    "time": 32
+   },
+   {
+    "do": "act",
+    "unit": 2,
+    "action": 33,
+    "value": 0
+   },
+   {
+    "do": "wait",
+    "time": 6
+   },
+   {
+    "do": "start_action",
+    "unit": 2,
+    "action": 34,
+    "value": 0
+   },
+   {
+    "do": "wait",
+    "time": 60
+   },
+   {
+    "do": "jump",
+    "label": "22"
+   },
+   {
+    "label": "21"
+   },
+   {
+    "do": "command_60"
+   },
+   {
+    "label": "22"
+   },
+   {
+    "do": "change_state",
+    "state": 9
+   },
+   {
+    "do": "set_flag",
+    "flag": 589,
+    "value": 0
+   },
+   {
+    "do": "command_52"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "fade",
+    "kind": 49,
+    "time": 60,
+    "light": 0
+   },
+   {
+    "do": "fade_song",
+    "volume": 0,
+    "time": 60,
+    "players": 1
+   },
+   {
+    "do": "remove_unit",
+    "unit": 0
+   },
+   {
+    "do": "leave",
+    "how": 5
+   },
+   {
+    "label": "vaan"
+   },
+   {
+    "do": "set_flag",
+    "flag": 548,
+    "value": 0
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "wait",
+    "time": 8
+   },
+   {
+    "do": "restore_unit",
+    "unit": 128
+   },
+   {
+    "do": "wait",
+    "time": 45
+   },
+   {
+    "do": "set_status",
+    "unit": 128,
+    "status": 45,
+    "on": 0
+   },
+   {
+    "do": "if_unit",
+    "unit": 255,
+    "label": "vaan_leader"
+   },
+   {
+    "do": "jump",
+    "label": "vaan_1"
+   },
+   {
+    "label": "vaan_leader"
+   },
+   {
+    "do": "turn_to",
+    "unit": 128,
+    "other": 255
+   },
+   {
+    "label": "vaan_1"
+   },
+   {
+    "do": "say",
+    "text": 10,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "wait",
+    "time": 31
+   },
+   {
+    "do": "turn_to",
+    "unit": 128,
+    "other": 76
+   },
+   {
+    "do": "turn_to",
+    "unit": 76,
+    "other": 128
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 76,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "say",
+    "text": 11,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "say",
+    "text": 12,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "say",
+    "text": 13,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "turn",
+    "unit": 128,
+    "facing": 0,
+    "value": 1
+   },
+   {
+    "do": "wait",
+    "time": 10
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "say",
+    "text": 14,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 76,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "say",
+    "text": 15,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "jump",
+    "label": "5"
+   }
+  ]
+ }
+}

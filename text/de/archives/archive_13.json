@@ -1,0 +1,8 @@
+{
+ "schema": "ffta-text-1",
+ "locale": "de",
+ "table": "archives/archive_13",
+ "entries": {
+  "0010": "[Ein Pirat der Lüfte]\nReisende erzählen von\neinem jungen Himmels-\npiraten namens Vaan.\nEr soll aus einer Welt\nvoller Luftschiffe nach\nIvalice gefallen sein.{wait}{clear}"
+ }
+}

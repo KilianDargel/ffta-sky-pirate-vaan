@@ -1,0 +1,17 @@
+{
+ "schema": "ffta-recruits-1",
+ "lists": {
+  "quin": {
+   "01": {
+    "chance": 100,
+    "character": "quin",
+    "job": 5,
+    "level": 0,
+    "abilities": [
+     "Steal: Gil",
+     "Steal: Ability"
+    ]
+   }
+  }
+ }
+}

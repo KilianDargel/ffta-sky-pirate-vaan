@@ -1,0 +1,9 @@
+{
+ "schema": "ffta-text-1",
+ "locale": "it",
+ "table": "strings/mission_names",
+ "entries": {
+  "0027": "A2 Map Test",
+  "0122": "Sky Pirate Vaan"
+ }
+}

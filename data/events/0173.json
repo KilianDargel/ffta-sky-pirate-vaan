@@ -1,0 +1,534 @@
+{
+ "schema": "ffta-events-1",
+ "event": {
+  "missions": "83 missions",
+  "texts": "mission_lines",
+  "commands": [
+   {
+    "do": "load_scene",
+    "scene": 0
+   },
+   {
+    "do": "command_48",
+    "value": 1
+   },
+   {
+    "do": "command_4e"
+   },
+   {
+    "do": "if_mission_bit_1",
+    "label": "orig"
+   },
+   {
+    "do": "if_no_mission_bit_2",
+    "label": "orig"
+   },
+   {
+    "do": "jump",
+    "label": "vaan"
+   },
+   {
+    "label": "orig"
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 1,
+    "time": 0
+   },
+   {
+    "do": "play_song",
+    "song": 255
+   },
+   {
+    "do": "command_4f",
+    "value": 1,
+    "on": 1
+   },
+   {
+    "do": "run",
+    "label": "8"
+   },
+   {
+    "do": "run",
+    "label": "9"
+   },
+   {
+    "do": "wait_tasks"
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "command_50",
+    "value": 0
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "change_state",
+    "state": 3
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "set_flag",
+    "flag": 550,
+    "value": 0
+   },
+   {
+    "do": "if_mission_bit_1",
+    "label": "1"
+   },
+   {
+    "do": "set_flag",
+    "flag": 544,
+    "value": 1
+   },
+   {
+    "do": "jump",
+    "label": "7"
+   },
+   {
+    "label": "1"
+   },
+   {
+    "do": "choose_unit",
+    "who": 128,
+    "place": 0
+   },
+   {
+    "do": "if_all_out",
+    "label": "10"
+   },
+   {
+    "do": "choose_unit",
+    "who": 254,
+    "place": 3
+   },
+   {
+    "label": "2"
+   },
+   {
+    "do": "if_defeat_leader",
+    "label": "3"
+   },
+   {
+    "do": "jump",
+    "label": "4"
+   },
+   {
+    "label": "3"
+   },
+   {
+    "do": "set_flag",
+    "flag": 545,
+    "value": 1
+   },
+   {
+    "do": "set_status",
+    "unit": 128,
+    "status": 45,
+    "on": 1
+   },
+   {
+    "label": "4"
+   },
+   {
+    "do": "if_flag",
+    "flag": 549,
+    "label": "7"
+   },
+   {
+    "do": "if_no_mission_bit_2",
+    "label": "5"
+   },
+   {
+    "do": "jump",
+    "label": "6"
+   },
+   {
+    "label": "5"
+   },
+   {
+    "do": "set_status",
+    "unit": 128,
+    "status": 45,
+    "on": 1
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "say",
+    "text": 0,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 255,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "turn_to",
+    "unit": 255,
+    "other": 128
+   },
+   {
+    "do": "say",
+    "text": 1,
+    "unit": 255,
+    "place": "auto"
+   },
+   {
+    "do": "jump",
+    "label": "7"
+   },
+   {
+    "label": "6"
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 255,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "say",
+    "text": 1,
+    "unit": 255,
+    "place": "auto"
+   },
+   {
+    "label": "7"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "leave",
+    "how": 4
+   },
+   {
+    "label": "8"
+   },
+   {
+    "do": "fade",
+    "kind": 19,
+    "time": 60,
+    "light": 100
+   },
+   {
+    "do": "end"
+   },
+   {
+    "label": "9"
+   },
+   {
+    "do": "fade_song",
+    "volume": 100,
+    "time": 30,
+    "players": 1
+   },
+   {
+    "do": "end"
+   },
+   {
+    "label": "10"
+   },
+   {
+    "do": "choose_unit",
+    "who": 255,
+    "place": 3
+   },
+   {
+    "do": "set_flag",
+    "flag": 549,
+    "value": 1
+   },
+   {
+    "do": "jump",
+    "label": "2"
+   },
+   {
+    "label": "vaan"
+   },
+   {
+    "do": "set_flag",
+    "flag": 548,
+    "value": 1
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 1,
+    "time": 0
+   },
+   {
+    "do": "play_song",
+    "song": 255
+   },
+   {
+    "do": "command_4f",
+    "value": 1,
+    "on": 1
+   },
+   {
+    "do": "run",
+    "label": "8"
+   },
+   {
+    "do": "run",
+    "label": "9"
+   },
+   {
+    "do": "wait_tasks"
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "command_50",
+    "value": 0
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "turn_to",
+    "unit": 128,
+    "other": 76
+   },
+   {
+    "do": "turn_to",
+    "unit": 76,
+    "other": 128
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 76,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "say",
+    "text": 2,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "say",
+    "text": 3,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "say",
+    "text": 4,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "say",
+    "text": 5,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "turn",
+    "unit": 76,
+    "facing": 0,
+    "value": 1
+   },
+   {
+    "do": "wait",
+    "time": 10
+   },
+   {
+    "do": "say",
+    "text": 6,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "say",
+    "text": 7,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "say",
+    "text": 8,
+    "unit": 76,
+    "place": "auto"
+   },
+   {
+    "do": "set_path",
+    "from": "12,4",
+    "to": "12,6",
+    "path": 0
+   },
+   {
+    "do": "set_path",
+    "from": "12,6",
+    "to": "10,6",
+    "path": 1
+   },
+   {
+    "do": "set_path",
+    "from": "10,6",
+    "to": "10,10",
+    "path": 2
+   },
+   {
+    "do": "set_path",
+    "from": "10,10",
+    "to": "6,10",
+    "path": 3
+   },
+   {
+    "do": "run",
+    "label": "penelo_walk"
+   },
+   {
+    "do": "camera_to",
+    "x": 160,
+    "y": 262,
+    "kind": 1,
+    "time": 60
+   },
+   {
+    "do": "wait_tasks"
+   },
+   {
+    "do": "move_to_cell",
+    "unit": 76,
+    "cell": "6,10",
+    "facing": 2,
+    "visible": 1
+   },
+   {
+    "do": "wait",
+    "time": 10
+   },
+   {
+    "do": "turn",
+    "unit": 128,
+    "facing": 0,
+    "value": 1
+   },
+   {
+    "do": "wait",
+    "time": 10
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 3,
+    "time": 4
+   },
+   {
+    "do": "say",
+    "text": 9,
+    "unit": 128,
+    "place": "auto"
+   },
+   {
+    "do": "change_state",
+    "state": 3
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "set_flag",
+    "flag": 550,
+    "value": 0
+   },
+   {
+    "do": "choose_unit",
+    "who": 128,
+    "place": 0
+   },
+   {
+    "do": "if_all_out",
+    "label": "vaan_out"
+   },
+   {
+    "do": "choose_unit",
+    "who": 254,
+    "place": 3
+   },
+   {
+    "label": "vaan_boss"
+   },
+   {
+    "do": "set_flag",
+    "flag": 545,
+    "value": 1
+   },
+   {
+    "do": "set_status",
+    "unit": 128,
+    "status": 45,
+    "on": 1
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "leave",
+    "how": 4
+   },
+   {
+    "label": "vaan_out"
+   },
+   {
+    "do": "choose_unit",
+    "who": 255,
+    "place": 3
+   },
+   {
+    "do": "set_flag",
+    "flag": 549,
+    "value": 1
+   },
+   {
+    "do": "jump",
+    "label": "vaan_boss"
+   },
+   {
+    "label": "penelo_walk"
+   },
+   {
+    "do": "walk_paths",
+    "unit": 76,
+    "first": 0,
+    "last": 3,
+    "value": 1
+   },
+   {
+    "do": "stand",
+    "unit": 76
+   },
+   {
+    "do": "end"
+   }
+  ]
+ }
+}

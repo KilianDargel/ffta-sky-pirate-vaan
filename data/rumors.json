@@ -1,0 +1,13 @@
+{
+ "schema": "ffta-rumors-1",
+ "rumors": {
+  "0010": {
+   "told": true,
+   "town": "any",
+   "told_from": 0,
+   "told_from_value": 0,
+   "told_until": 0,
+   "told_until_value": 0
+  }
+ }
+}

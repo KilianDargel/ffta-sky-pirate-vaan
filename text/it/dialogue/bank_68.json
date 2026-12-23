@@ -1,0 +1,23 @@
+{
+ "schema": "ffta-text-1",
+ "locale": "it",
+ "table": "dialogue/bank_68",
+ "entries": {
+  "0024": "So you're the clan\neveryone's talking\nabout? Show me!{wait}{clear}",
+  "0025": "We're Clan {insert:3}.\nGet ready, sky pirate!{wait}{clear}",
+  "0026": "Vaan! You can't just\nfly off and leave me\nbehind every time!{wait}{clear}",
+  "0027": "I told you, Penelo.\nA sky pirate has to\ntravel light!{wait}{clear}",
+  "0028": "Light!? You took all\nour gil with you,\nyou dolt!{wait}{clear}",
+  "0029": "...Borrowed.\nI borrowed it.{wait}{clear}",
+  "0030": "Oh! You must be the\nclan from the pub.{wait}{clear}",
+  "0031": "Would you please\npunch some sense\ninto him for me?{wait}{clear}",
+  "0032": "Tssk, I'll show you.\nMaybe we'll go easy\non you... a little.{wait}{clear}",
+  "0033": "Hah! Bring it on!\nSky pirates never\nlose a fight!{wait}{clear}",
+  "0034": "Ow, ow... Okay,\nokay! I give up!{wait}{clear}",
+  "0035": "Now say it, Vaan.{wait}{clear}",
+  "0036": "...Sorry, Penelo.\nI should've asked\nbefore I left.{wait}{clear}",
+  "0037": "Was that so hard?{wait}{clear}",
+  "0038": "You guys are pretty\nstrong, though. Mind\nif I tag along?{wait}{clear}",
+  "0039": "Then I'm coming too,\nto keep an eye on him.\nThanks, everyone!{wait}{clear}"
+ }
+}
