@@ -3,6 +3,7 @@
  "locale": "en",
  "table": "archives/archive_15",
  "entries": {
+  "0026": "A rare blue goblin specimen\nhas been spotted! Goblins\nvanish from these lands in\ntime, so Blue Mages and\nHunters, take your chance!\n{skip:16}Monster Scholar{clear}",
   "0121": "My friend Vaan took off with\nour gil again! He just left\nCyril and might be at\nMuskmallow Field! Join me in\ntalking some sense into him!\n{skip:16}Penelo, Dancer{clear}"
  }
 }

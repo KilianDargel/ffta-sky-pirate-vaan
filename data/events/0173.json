@@ -265,6 +265,115 @@
     "label": "vaan"
    },
    {
+    "do": "if_unit_able",
+    "unit": 76,
+    "label": "vaan_main"
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 1,
+    "time": 0
+   },
+   {
+    "do": "play_song",
+    "song": 255
+   },
+   {
+    "do": "command_4f",
+    "value": 1,
+    "on": 1
+   },
+   {
+    "do": "run",
+    "label": "8"
+   },
+   {
+    "do": "run",
+    "label": "9"
+   },
+   {
+    "do": "wait_tasks"
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "command_50",
+    "value": 0
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "change_state",
+    "state": 3
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "set_flag",
+    "flag": 550,
+    "value": 0
+   },
+   {
+    "do": "choose_unit",
+    "who": 128,
+    "place": 0
+   },
+   {
+    "do": "if_all_out",
+    "label": "vaan_out"
+   },
+   {
+    "do": "choose_unit",
+    "who": 254,
+    "place": 3
+   },
+   {
+    "do": "jump",
+    "label": "vaan_boss"
+   },
+   {
+    "label": "vaan_main"
+   },
+   {
     "do": "set_flag",
     "flag": 548,
     "value": 1

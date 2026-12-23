@@ -5,6 +5,8 @@
 - Penelo fights beside the clan as a guest White Mage (Cure, Cura, Esuna) instead of the White Mage guest; she
   walks over to the clan after the intro. Two clan units besides her.
 - Fixed: bow attacks froze the mission. Penelo was hidden with a "not visible" flag after the intro.
+- The test mission "A2 Map Test" becomes "Rare Blue Goblin": a repeatable hunt for a single goblin on Adventurer's
+  Rest, 600 gil fee, no rewards, for Blue Mages and Hunters after goblins stop appearing.
 - Vaan's walk no longer sways, and his frames fit the game's 8-pixel columns, so he no longer vanishes near the
   screen edge.
 

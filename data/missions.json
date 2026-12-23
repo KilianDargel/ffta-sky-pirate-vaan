@@ -5,7 +5,7 @@
    "rank": 3,
    "behavior": 2,
    "icon": "battle",
-   "information_fee": 0,
+   "information_fee": 600,
    "reward_gil": 0,
    "reward_ap": 0,
    "recruit": "from_items",
@@ -29,7 +29,14 @@
    "territory": 0,
    "availability_days": 0,
    "clear_condition": "battle",
-   "cancellable": true
+   "cancellable": true,
+   "reward_item_1": 0,
+   "reward_item_2": 0,
+   "reward_card_1": 0,
+   "reward_card_2": 0,
+   "reward_clan_points": 0,
+   "reward_combat_points": 0,
+   "reward_track_points": 0
   },
   "0122": {
    "rank": 3,

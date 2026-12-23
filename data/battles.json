@@ -14,7 +14,7 @@
      "character": 1,
      "job": 44,
      "second_job": 0,
-     "level": 1,
+     "level": 0,
      "level_variance": 0,
      "x": 11,
      "y": 2,
@@ -30,13 +30,16 @@
      "item_4": 0,
      "item_5": 0,
      "hidden_weapon": 0,
-     "abilities": [],
-     "reaction": "none",
+     "abilities": [
+      "Goblin Punch",
+      "Counter"
+     ],
+     "reaction": "Counter",
      "support": "none"
     },
     "02": {
-     "character": 1,
-     "job": 13,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,
@@ -59,8 +62,8 @@
      "support": "none"
     },
     "03": {
-     "character": 1,
-     "job": 28,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,
@@ -83,8 +86,8 @@
      "support": "none"
     },
     "04": {
-     "character": 1,
-     "job": 5,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,
@@ -107,8 +110,8 @@
      "support": "none"
     },
     "05": {
-     "character": 1,
-     "job": 7,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,
@@ -131,8 +134,8 @@
      "support": "none"
     },
     "06": {
-     "character": 1,
-     "job": 33,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,
@@ -155,8 +158,8 @@
      "support": "none"
     },
     "07": {
-     "character": 1,
-     "job": 8,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,
@@ -179,8 +182,8 @@
      "support": "none"
     },
     "08": {
-     "character": 1,
-     "job": 21,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,
@@ -203,8 +206,8 @@
      "support": "none"
     },
     "09": {
-     "character": 1,
-     "job": 11,
+     "character": 56,
+     "job": 96,
      "second_job": 0,
      "level": 1,
      "level_variance": 0,

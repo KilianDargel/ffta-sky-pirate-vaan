@@ -6,7 +6,10 @@
    "first_event": 173,
    "battle": 330,
    "clan_battle": 0,
-   "clan": 0
+   "clan": 0,
+   "leaders_talk": false,
+   "silent_enemies": true,
+   "clan_fight": false
   },
   "0172": {
    "place": 2,

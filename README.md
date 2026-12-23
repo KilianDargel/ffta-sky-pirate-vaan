@@ -18,7 +18,9 @@ Final Fantasy Tactics Advance.
 - Penelo fights beside two of your units.
   After you win, a generic Thief Vaan joins your clan as a Thief with Steal: Gil and Steal: Ability.
 - **Vaan and Penelo** with their FFTA2 sprites and portraits, in FFTA's colors.
-- **Test mission "A2 Map Test"**, in the pubs from the start, to walk on the other map **Adventurer's Rest** from FFTA2.
+- **Mission "Rare Blue Goblin"**, in the pubs from the start, on the other map **Adventurer's Rest** from FFTA2. A
+  repeatable hunt for a single goblin (600 gil, no rewards), so Blue Mages and Hunters still get their chance after
+  goblins stop appearing.
 - Texts in English. The mission's name, description and rumor are also in German; the other languages show
   English for now. That's WIP.
 
@@ -50,15 +52,15 @@ While the mod is on:
 | Recruit list | `quin` | Quin: Sage (job 27), 20 %, clan level +4, Ultima Blow and Giga Flare | Vaan: Thief (job 5), 100 %, clan level, Steal: Gil and Steal: Ability | Used by "Missing Prof" (mission 0066) and "Sky Pirate Vaan": both offer Vaan |
 | Name | `story_names` 0097 | "Quin" | "Vaan" | Quin's name reads "Vaan" |
 | Name | `story_names` 0100 | Unused placeholder | "Penelo" | None |
-| Event | 0173 | Start of the pub missions | Adds the intro of "Sky Pirate Vaan" | None: other missions take the original path |
+| Event | 0173 | Start of the pub missions | Adds the intros of "Sky Pirate Vaan" and "Rare Blue Goblin" | None: other missions take the original path |
 | Event | 0175 | Victory of the pub missions | Adds the ending of "Sky Pirate Vaan" | None: other missions take the original path |
 | Map | 0144 | Unused copy of the common field | Muskmallow Field | None |
 | Map | 0146 | Unused copy of the common field | Adventurer's Rest | None |
-| Mission | 0027 | Unused ("dummy") | "A2 Map Test" | None |
+| Mission | 0027 | Unused ("dummy") | "Rare Blue Goblin", description in `archive_15` 0026 | None |
 | Mission | 0122 | Unused ("dummy") | "Sky Pirate Vaan", description in `archive_15` 0121 | None |
 | Scene | 0171, 0172 | Unused | Scenes of the two missions | None |
 | Battle | 0003 | Unused (map 0160) | Vaan and Penelo on map 0144 | None |
-| Battle | 0330 | Unused (map 0068) | Test battle on map 0146 | None |
+| Battle | 0330 | Unused (map 0068) | One goblin on map 0146; its 8 other units become character 0056 and are taken away at the start | None |
 | Rumor | 0010 | Never told ("Famfrit") | "Sky Pirate", text in `archive_13` 0010, title in `misc_labels` 0011 | None |
 | Lines | `bank_68` 0024 to 0039 | Empty lines of scene 0172 | The mission's dialogue | None |
 | Flag | 548 | Cleared at the start of every battle | Marks "Sky Pirate Vaan" between its start and its victory | None |
