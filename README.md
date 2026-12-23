@@ -1,37 +1,41 @@
 # FFTA2: Sky Pirate Vaan
 
-A mod for FFTA DE-ReBuild that brings Vaan, Penelo and two maps from Final Fantasy Tactics A2 into
+A mod for FFTA DE-ReBuild that ports Vaan, Penelo and two maps from Final Fantasy Tactics A2 into
 Final Fantasy Tactics Advance.
 
-**This is a beta.** It was tried in a few battles on Windows, not through the whole story.
+**This is a Alpha.** It was tried in a few battles on Windows, not through the whole story.
 
-**It needs [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) 1.4.0 or later** and your
-own European copy of the game.
+**It needs [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) 1.4.0 or later**.
+
+## Spoiler-Free Version
+- Check the new **rumor "Sky Pirate"** in the pubs
 
 ## What it adds
 
 - **Rumor "Sky Pirate"** in the pubs. Reading it opens the mission **"Sky Pirate Vaan"** (reward 1000 gil and a
   Manganese).
-- **The mission** is on **Muskmallow Field** from FFTA2. Before the fight, Penelo and Vaan argue, and she asks your
-  clan to knock some sense into him. Penelo fights beside two of your units as a White Mage.
-  After you win, they make up, and Vaan joins your clan as a Thief with Steal: Gil and Steal: Ability.
+- **The mission** on the ported map **Muskmallow Field** from FFTA2 can be started in Cyril.
+- Penelo fights beside two of your units.
+  After you win, a generic Thief Vaan joins your clan as a Thief with Steal: Gil and Steal: Ability.
 - **Vaan and Penelo** with their FFTA2 sprites and portraits, in FFTA's colors.
-- **Test mission "A2 Map Test"**, in the pubs from the start, to walk on **Adventurer's Rest** from FFTA2.
+- **Test mission "A2 Map Test"**, in the pubs from the start, to walk on the other map **Adventurer's Rest** from FFTA2.
 - Texts in English. The mission's name, description and rumor are also in German; the other languages show
-  English for now.
+  English for now. That's WIP.
 
-## Disclaimer: what it replaces
+## Disclaimer:
 
-The mod API has no room for new characters or sprites yet, so the mod reuses slots of the original game. While
-the mod is on:
+The mod API has **no room** for new characters, sprites, jobs, etc. yet, so the mod reuses slots of the original game.
+I tried to use placeholders/unused if possible, but there are still some limitations here.
 
-1. **Penelo replaces the two blonde schoolgirls** of the real world. You see her in the opening snowball fight
-   and in the ending; the second girl there is a green-tinted Penelo.
+While the mod is on:
+
+1. **Penelo replaces the two blonde schoolgirls** in the intro in the real world. You see them in the opening snowball fight
+   and in the ending..
 2. **Llednar looks like Vaan** in his story battles and scenes.
 3. **The man in the ending epilogue** who used to work for Mr. Randell looks like Vaan.
-4. **Quin never joins.** The mission "Missing Prof" offers Vaan instead, every time, and Quin's name reads "Vaan".
+4. The hidden character **Quin cannot be recruited anymore**. The mission "Missing Prof" offers Vaan instead, every time, and Quin's name reads "Vaan".
 5. **Another mod that changes the start or the victory of the pub missions** (events 173 and 175), or that uses one
-   of the free slots below, does not work together with this one.
+   of the free slots below, does not work together with this one!
 
 ### Every slot it changes
 
@@ -59,16 +63,14 @@ the mod is on:
 | Lines | `bank_68` 0024 to 0039 | Empty lines of scene 0172 | The mission's dialogue | None |
 | Flag | 548 | Cleared at the start of every battle | Marks "Sky Pirate Vaan" between its start and its victory | None |
 
-No job is changed. The mission uses the Thief (job 5) for Vaan and the Hume White Mage (job 7) for Penelo.
-
 ### Known issues
 
 - **Vaan can vanish all at once at the edge of the screen**, where other units are cut off bit by bit. He uses
-  Llednar's slot, which is wider than a normal unit's.
+  Llednar's slot, which is wider than a normal unit's, so culling is a bit weird.
 - **Vaan joins as an ordinary Thief** with the usual Thief look. The game gives recruits the look of their job; only
-  story characters have their own, and those are fixed in the game's code.
+  story characters have their own, and those are fixed in the game's code. I don't want to break any, until modding API support improves. 
 - **Penelo has no staff.** Her sprite has no staff animations, so she fights with bare hands. The game prints a
-  warning about it when it loads the mod.
+  warning about it when it loads the mod. She isn't recruitable anyway (yet), as this storyline is WIP.
 - If Penelo is knocked out, she says her lines of the ending lying down.
 
 ## Install
@@ -76,7 +78,8 @@ No job is changed. The mission uses the Thief (job 5) for Vaan and the Hume Whit
 Copy this folder into your mods folder and restart. Or open **System > Mods** in the game and add the link of
 this repository (it has to be public for that).
 
-Turn the mod off to get the original slots back. Units that already joined stay in your save.
+Turn the mod off to get the original slots back. **Units that already joined stay in your save**,
+i.e. play the intro -> use this mod -> deactivate it for a seamless experience.
 
 ## License
 
