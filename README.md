@@ -3,7 +3,7 @@
 A mod for FFTA DE-ReBuild that ports Vaan, Penelo and two maps from Final Fantasy Tactics A2 into
 Final Fantasy Tactics Advance.
 
-**This is a Alpha.** It was tried in a few battles on Windows, not through the whole story.
+**This is an Alpha.** It was tried in a few battles on Windows, not through the whole story.
 
 **It needs [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) 1.4.0 or later**.
 
@@ -23,6 +23,8 @@ Final Fantasy Tactics Advance.
   goblins stop appearing.
 - Texts in English. The mission's name, description and rumor are also in German; the other languages show
   English for now. That's WIP.
+
+<img width="1920" height="1086" alt="image" src="https://github.com/user-attachments/assets/c0448ece-2108-4f8f-9134-fac7608ef12f" />
 
 ## Disclaimer:
 
@@ -74,6 +76,7 @@ While the mod is on:
 - **Penelo has no staff.** Her sprite has no staff animations, so she fights with bare hands. The game prints a
   warning about it when it loads the mod. She isn't recruitable anyway (yet), as this storyline is WIP.
 - If Penelo is knocked out, she says her lines of the ending lying down.
+- Some of the map front-layers (e.g. [here](graphics/maps/0144_front.png)) kinda suck, since I did that partly manually. I'd need proper tooling to import FFTA2 -> FFTA, which I might get around. 
 
 ## Install
 
@@ -87,3 +90,4 @@ i.e. play the intro -> use this mod -> deactivate it for a seamless experience.
 
 [MIT](LICENSE). It covers the files of this mod, not Final Fantasy Tactics Advance or Final Fantasy Tactics A2,
 whose characters, pictures and maps belong to Square Enix.
+Most of the sprites were used from [spriter-resource](https://www.spriters-resource.com/ds_dsi/ffta2/), credits to them.
