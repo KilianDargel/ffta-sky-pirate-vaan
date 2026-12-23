@@ -3,6 +3,11 @@
 A mod for FFTA DE-ReBuild that ports Vaan, Penelo and two maps from Final Fantasy Tactics A2 into
 Final Fantasy Tactics Advance.
 
+I mainly did this to:
+- Not have to grind Steal Ability (Clan Level Negotation 30) early anymore.
+- Don't miss blue goblins again.
+- Learn the capabilities (and limitations) of FFTA modding tools. 
+
 **This is an Alpha.** It was tried in a few battles on Windows, not through the whole story.
 
 **It needs [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) 1.4.0 or later**.
