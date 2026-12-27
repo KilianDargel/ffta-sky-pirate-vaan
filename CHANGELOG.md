@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4 (2026-12-27)
+
+- The mission "Rare Blue Goblin" and the map Adventurer's Rest moved to their own mod,
+  [Sky Blue Goblins](https://github.com/KilianDargel/ffta-sky-blue-goblins).
+
 ## 0.3 (2026-12-23)
 
 - Penelo fights beside the clan as a guest White Mage (Cure, Cura, Esuna) instead of the White Mage guest; she
