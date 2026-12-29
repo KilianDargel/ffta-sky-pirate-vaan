@@ -7,7 +7,7 @@
 - Vaan joins as himself, with his own look and name, and only while he isn't in the clan. He no longer brings
   Steal: Gil and Steal: Ability.
 - The epilogue man, the schoolgirl character and Quin's name are the originals again.
-- Works together with Sky Blue Goblins 0.2: both carry the same event 0173.
+- Works together with Repeat Blue Goblins 0.2: both carry the same event 0173.
 - Penelo stands up for the ending if she was knocked out.
 - Vaan's staff, rod and bow attacks show his knife swing instead of nothing.
 - The mission also gives a Cinquedea, which teaches Steal: Ability, since Vaan no longer brings it.
@@ -16,7 +16,7 @@
 ## 0.4 (2026-12-27)
 
 - The mission "Rare Blue Goblin" and the map Adventurer's Rest moved to their own mod,
-  [Sky Blue Goblins](https://github.com/KilianDargel/ffta-sky-blue-goblins).
+  [Repeat Blue Goblins](https://github.com/KilianDargel/ffta-repeat-blue-goblins).
 
 ## 0.3 (2026-12-23)
 

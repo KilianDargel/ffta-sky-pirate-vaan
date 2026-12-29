@@ -5,7 +5,7 @@ Final Fantasy Tactics Advance.
 
 I mainly did this to:
 - Not have to grind Steal Ability (Clan Level Negotation 30) early anymore.
-- Don't miss blue goblins again (that's its own mod now: [Sky Blue Goblins](https://github.com/KilianDargel/ffta-sky-blue-goblins)).
+- Don't miss blue goblins again (that's its own mod now: [Repeat Blue Goblins](https://github.com/KilianDargel/ffta-repeat-blue-goblins)).
 - Learn the capabilities (and limitations) of FFTA modding tools. 
 
 **This is an Alpha.** It was tried in a few battles on Windows, not through the whole story.
@@ -45,7 +45,7 @@ While the mod is on:
 2. **Llednar looks like Vaan** in his story battles and scenes.
 3. The hidden character **Quin cannot be recruited anymore**. The mission "Missing Prof" offers Vaan instead, until he is in your clan.
 4. **Another mod that changes the start or the victory of the pub missions** (events 173 and 175), or that uses one
-   of the free slots below, does not work together with this one! [Sky Blue Goblins](https://github.com/KilianDargel/ffta-sky-blue-goblins)
+   of the free slots below, does not work together with this one! [Repeat Blue Goblins](https://github.com/KilianDargel/ffta-repeat-blue-goblins)
    0.2 is the exception: both mods carry the same event 0173.
 
 ### Every slot it changes
