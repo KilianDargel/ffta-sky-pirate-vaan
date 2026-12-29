@@ -32,6 +32,9 @@ I mainly did this to:
 
 <img width="1920" height="1086" alt="image" src="https://github.com/user-attachments/assets/c0448ece-2108-4f8f-9134-fac7608ef12f" />
 
+<img width="1019" height="577" alt="image" src="https://github.com/user-attachments/assets/22d5d54e-299d-4058-a479-cf464366f3b4" />
+
+
 ## Disclaimer:
 
 Vaan and Penelo are added characters (0110 and 0111). The mod API has **no room** for new sprites, portraits or
