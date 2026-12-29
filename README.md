@@ -10,18 +10,22 @@ I mainly did this to:
 
 **This is an Alpha.** It was tried in a few battles on Windows, not through the whole story.
 
-**It needs [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) 1.4.0 or later**.
+**It needs [FFTA DE-ReBuild](https://github.com/DragonautMk/FFTA-DE-ReBuild/releases) 1.5.0 or later** (mod API 10).
+
+> [!WARNING]
+> Vaan and Penelo are added characters, so the game keeps **a separate save** while this mod is on, and it
+> starts empty: you begin a new game. Your normal save stays where it is and comes back when you turn the mod off.
 
 ## Spoiler-Free Version
 - Check the new **rumor "Sky Pirate"** in the pubs
 
 ## What it adds
 
-- **Rumor "Sky Pirate"** in the pubs. Reading it opens the mission **"Sky Pirate Vaan"** (reward 1000 gil and a
-  Manganese).
+- **Rumor "Sky Pirate"** in the pubs. Reading it opens the mission **"Sky Pirate Vaan"** (reward 1000 gil, a
+  Manganese and a Cinquedea).
 - **The mission** on the ported map **Muskmallow Field** from FFTA2 can be started in Cyril.
 - Penelo fights beside two of your units.
-  After you win, a generic Thief Vaan joins your clan as a Thief with Steal: Gil and Steal: Ability.
+  After you win, Vaan joins your clan as a Thief, with his own look and name.
 - **Vaan and Penelo** with their FFTA2 sprites and portraits, in FFTA's colors.
 - Texts in English. The mission's name, description and rumor are also in German; the other languages show
   English for now. That's WIP.
@@ -30,33 +34,32 @@ I mainly did this to:
 
 ## Disclaimer:
 
-The mod API has **no room** for new characters, sprites, jobs, etc. yet, so the mod reuses slots of the original game.
+Vaan and Penelo are added characters (0110 and 0111). The mod API has **no room** for new sprites, portraits or
+recruit lists yet, so the mod still reuses some slots of the original game.
 I tried to use placeholders/unused if possible, but there are still some limitations here.
 
 While the mod is on:
 
-1. **Penelo replaces the two blonde schoolgirls** in the intro in the real world. You see them in the opening snowball fight
+1. **The two blonde schoolgirls look like Penelo** in the intro in the real world. You see them in the opening snowball fight
    and in the ending.
 2. **Llednar looks like Vaan** in his story battles and scenes.
-3. **The man in the ending epilogue** who used to work for Mr. Randell looks like Vaan.
-4. The hidden character **Quin cannot be recruited anymore**. The mission "Missing Prof" offers Vaan instead, every time, and Quin's name reads "Vaan".
-5. **Another mod that changes the start or the victory of the pub missions** (events 173 and 175), or that uses one
-   of the free slots below, does not work together with this one!
+3. The hidden character **Quin cannot be recruited anymore**. The mission "Missing Prof" offers Vaan instead, until he is in your clan.
+4. **Another mod that changes the start or the victory of the pub missions** (events 173 and 175), or that uses one
+   of the free slots below, does not work together with this one! [Sky Blue Goblins](https://github.com/KilianDargel/ffta-sky-blue-goblins)
+   0.2 is the exception: both mods carry the same event 0173.
 
 ### Every slot it changes
 
 | Kind | Slot | Original | Now | Effect on the original game |
 |---|---|---|---|---|
-| Sprite | 0055 | Llednar | Vaan, with 3 more animations (19, 35, 39) | Llednar looks like Vaan |
+| Sprite | 0055 | Llednar | Vaan, with more animations (19, 35, 39; staff, rod and bow attacks 26 to 31 show his knife swing) | Llednar looks like Vaan |
 | Portrait | 0067 | Llednar | Vaan | Llednar's portrait is Vaan's |
 | Sprite | 0058 | Schoolgirls (characters 0056, 0076) | Penelo, with 7 more animations (06 to 11, 15) | The schoolgirls look like Penelo |
 | Portrait | 0100 | Schoolgirl (character 0076) | Penelo | Her portrait is Penelo's. The other girl (0056) keeps her own |
-| Character | 0076 | Schoolgirl: Custodian (job 96) | Penelo: Hume White Mage (job 7) | None seen: she only appears in scenes |
-| Character | 0093 | Epilogue man: sprite 0085, portrait 0102 | Vaan: sprite 0055, portrait 0067, red as an enemy | The epilogue man looks like Vaan |
-| Recruit list | `quin` | Quin: Sage (job 27), 20 %, clan level +4, Ultima Blow and Giga Flare | Vaan: Thief (job 5), 100 %, clan level, Steal: Gil and Steal: Ability | Used by "Missing Prof" (mission 0066) and "Sky Pirate Vaan": both offer Vaan |
-| Name | `story_names` 0097 | "Quin" | "Vaan" | Quin's name reads "Vaan" |
-| Name | `story_names` 0100 | Unused placeholder | "Penelo" | None |
-| Event | 0173 | Start of the pub missions | Adds the intro of "Sky Pirate Vaan" | None: other missions take the original path |
+| Added character | 0110 `vaan` | Free | Vaan: Thief (job 5), sprite 0055, portrait 0067 | None |
+| Added character | 0111 `penelo` | Free | Penelo: White Mage (job 7), sprite 0058, portrait 0100 | None |
+| Recruit list | `quin` | Quin: Sage (job 27), 20 %, clan level +4, Ultima Blow and Giga Flare | Vaan, 100 %, clan level | Used by "Missing Prof" (mission 0066) and "Sky Pirate Vaan": both offer Vaan until he joins |
+| Event | 0173 | Start of the pub missions | Adds the intro of "Sky Pirate Vaan" and the start of "Rare Blue Goblin" | None: other missions take the original path |
 | Event | 0175 | Victory of the pub missions | Adds the ending of "Sky Pirate Vaan" | None: other missions take the original path |
 | Map | 0144 | Unused copy of the common field | Muskmallow Field | None |
 | Mission | 0122 | Unused ("dummy") | "Sky Pirate Vaan", description in `archive_15` 0121 | None |
@@ -70,11 +73,14 @@ While the mod is on:
 
 - **Vaan can vanish all at once at the edge of the screen**, where other units are cut off bit by bit. He uses
   Llednar's slot, which is wider than a normal unit's, so culling is a bit weird.
-- **Vaan joins as an ordinary Thief** with the usual Thief look. The game gives recruits the look of their job; only
-  story characters have their own, and those are fixed in the game's code. I don't want to break any, until modding API support improves. 
+- **Vaan starts without mastered abilities.** A recruit that is an added character can't bring any yet. The mission
+  gives a Cinquedea instead: with it, Vaan learns Steal: Ability as a Thief.
+- **Vaan looks the same in every job**, like the story characters. With a staff, rod or bow he swings his knife.
+- **In the clan list Vaan shows as a blue Soldier.** The list has small pictures only for the jobs and the story characters.
+- **The target area of a spell is drawn over Vaan's head** while he walks in place; other units cover it.
 - **Penelo has no staff.** Her sprite has no staff animations, so she fights with bare hands. The game prints a
   warning about it when it loads the mod. She isn't recruitable anyway (yet), as this storyline is WIP.
-- If Penelo is knocked out, she says her lines of the ending lying down.
+- If Penelo is knocked out, she is invisible until the battle ends; for the ending she stands up again.
 - Some of the map front-layers (e.g. [here](graphics/maps/0144_front.png)) kinda suck, since I did that partly manually. I'd need proper tooling to import FFTA2 -> FFTA, which I might get around. 
 
 ## Install
@@ -82,8 +88,8 @@ While the mod is on:
 Copy this folder into your mods folder and restart. Or open **System > Mods** in the game and add the link of
 this repository (it has to be public for that).
 
-Turn the mod off to get the original slots back. **Units that already joined stay in your save**,
-i.e. play the intro -> use this mod -> deactivate it for a seamless experience. His name may then read "Quin" (not tested yet).
+Turn the mod off to get the original slots and your normal save back. The save made with the mod stays in
+`Data/saves/CharacterModSaves/` and needs the mod to load.
 
 ## License
 

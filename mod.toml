@@ -1,7 +1,7 @@
 id = "sky-pirate-vaan"
-api = 2
+api = 10
 name = "FFTA2: Sky Pirate Vaan"
-version = "0.4"
+version = "0.5"
 author = "kdargel"
 description = "The rumor \"Sky Pirate\" unlocks the mission \"Sky Pirate Vaan\" on Muskmallow Field from FFTA2: Penelo fights beside your clan to knock some sense into Vaan, who joins afterwards."
 game = "eur"

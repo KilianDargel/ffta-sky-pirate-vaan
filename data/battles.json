@@ -12,7 +12,7 @@
    "objective": "defeat_leader",
    "units": {
     "01": {
-     "character": 76,
+     "character": "sky-pirate-vaan:penelo",
      "job": 7,
      "level": 0,
      "level_variance": 0,
@@ -22,7 +22,6 @@
      "enemy": false,
      "leader": false,
      "guest": true,
-     "name_entry": 100,
      "item_1": 0,
      "item_2": 285,
      "item_3": 323,
@@ -35,7 +34,7 @@
      ]
     },
     "02": {
-     "character": 93,
+     "character": "sky-pirate-vaan:vaan",
      "job": 5,
      "second_job": 0,
      "level": 5,
@@ -46,7 +45,6 @@
      "enemy": true,
      "leader": true,
      "guest": false,
-     "name_entry": 97,
      "title_entry": 0,
      "item_1": 36,
      "item_2": 283,

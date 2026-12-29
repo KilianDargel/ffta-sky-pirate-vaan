@@ -757,6 +757,19 @@
     "on": 0
    },
    {
+    "do": "if_health_above",
+    "unit": 111,
+    "health": 0,
+    "label": "penelo_up"
+   },
+   {
+    "do": "restore_unit",
+    "unit": 111
+   },
+   {
+    "label": "penelo_up"
+   },
+   {
     "do": "if_unit",
     "unit": 255,
     "label": "vaan_leader"
@@ -789,23 +802,23 @@
    {
     "do": "turn_to",
     "unit": 128,
-    "other": 76
+    "other": 111
    },
    {
     "do": "turn_to",
-    "unit": 76,
+    "unit": 111,
     "other": 128
    },
    {
     "do": "camera_to_unit",
-    "unit": 76,
+    "unit": 111,
     "kind": 3,
     "time": 4
    },
    {
     "do": "say",
     "text": 11,
-    "unit": 76,
+    "unit": "sky-pirate-vaan:penelo",
     "place": "auto"
    },
    {
@@ -817,7 +830,7 @@
    {
     "do": "say",
     "text": 13,
-    "unit": 76,
+    "unit": "sky-pirate-vaan:penelo",
     "place": "auto"
    },
    {
@@ -844,14 +857,14 @@
    },
    {
     "do": "camera_to_unit",
-    "unit": 76,
+    "unit": 111,
     "kind": 3,
     "time": 4
    },
    {
     "do": "say",
     "text": 15,
-    "unit": 76,
+    "unit": "sky-pirate-vaan:penelo",
     "place": "auto"
    },
    {

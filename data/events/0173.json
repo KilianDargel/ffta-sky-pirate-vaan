@@ -24,8 +24,12 @@
     "label": "orig"
    },
    {
-    "do": "jump",
+    "do": "if_defeat_leader",
     "label": "vaan"
+   },
+   {
+    "do": "jump",
+    "label": "goblin"
    },
    {
     "label": "orig"
@@ -262,6 +266,143 @@
     "label": "2"
    },
    {
+    "label": "goblin"
+   },
+   {
+    "do": "set_flag",
+    "flag": 544,
+    "value": 1
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "remove_unit",
+    "unit": 56
+   },
+   {
+    "do": "camera_to_unit",
+    "unit": 128,
+    "kind": 1,
+    "time": 0
+   },
+   {
+    "do": "play_song",
+    "song": 255
+   },
+   {
+    "do": "command_4f",
+    "value": 1,
+    "on": 1
+   },
+   {
+    "do": "run",
+    "label": "8"
+   },
+   {
+    "do": "run",
+    "label": "9"
+   },
+   {
+    "do": "wait_tasks"
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "command_50",
+    "value": 0
+   },
+   {
+    "do": "wait",
+    "time": 20
+   },
+   {
+    "do": "change_state",
+    "state": 3
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "set_flag",
+    "flag": 550,
+    "value": 0
+   },
+   {
+    "do": "choose_unit",
+    "who": 128,
+    "place": 0
+   },
+   {
+    "do": "if_all_out",
+    "label": "goblin_out"
+   },
+   {
+    "do": "choose_unit",
+    "who": 254,
+    "place": 3
+   },
+   {
+    "do": "jump",
+    "label": "goblin_boss"
+   },
+   {
+    "label": "goblin_boss"
+   },
+   {
+    "do": "wait",
+    "time": 30
+   },
+   {
+    "do": "leave",
+    "how": 4
+   },
+   {
+    "label": "goblin_out"
+   },
+   {
+    "do": "choose_unit",
+    "who": 255,
+    "place": 3
+   },
+   {
+    "do": "set_flag",
+    "flag": 549,
+    "value": 1
+   },
+   {
+    "do": "jump",
+    "label": "goblin_boss"
+   },
+   {
     "label": "vaan"
    },
    {
@@ -310,23 +451,23 @@
    {
     "do": "turn_to",
     "unit": 128,
-    "other": 76
+    "other": 111
    },
    {
     "do": "turn_to",
-    "unit": 76,
+    "unit": 111,
     "other": 128
    },
    {
     "do": "camera_to_unit",
-    "unit": 76,
+    "unit": 111,
     "kind": 3,
     "time": 4
    },
    {
     "do": "say",
     "text": 2,
-    "unit": 76,
+    "unit": 111,
     "place": "auto"
    },
    {
@@ -338,7 +479,7 @@
    {
     "do": "say",
     "text": 4,
-    "unit": 76,
+    "unit": 111,
     "place": "auto"
    },
    {
@@ -349,7 +490,7 @@
    },
    {
     "do": "turn",
-    "unit": 76,
+    "unit": 111,
     "facing": 0,
     "value": 1
    },
@@ -360,19 +501,19 @@
    {
     "do": "say",
     "text": 6,
-    "unit": 76,
+    "unit": 111,
     "place": "auto"
    },
    {
     "do": "say",
     "text": 7,
-    "unit": 76,
+    "unit": 111,
     "place": "auto"
    },
    {
     "do": "say",
     "text": 8,
-    "unit": 76,
+    "unit": 111,
     "place": "auto"
    },
    {
@@ -415,7 +556,7 @@
    },
    {
     "do": "move_to_cell",
-    "unit": 76,
+    "unit": 111,
     "cell": "6,10",
     "facing": 2,
     "visible": 1
@@ -517,14 +658,14 @@
    },
    {
     "do": "walk_paths",
-    "unit": 76,
+    "unit": 111,
     "first": 0,
     "last": 3,
     "value": 1
    },
    {
     "do": "stand",
-    "unit": 76
+    "unit": 111
    },
    {
     "do": "end"

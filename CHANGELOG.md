@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.5 (2026-12-29)
+
+- Needs FFTA DE-ReBuild 1.5.0 (mod API 10). Vaan and Penelo are added characters (0110, 0111), so the mod
+  uses a separate save that starts with a new game.
+- Vaan joins as himself, with his own look and name, and only while he isn't in the clan. He no longer brings
+  Steal: Gil and Steal: Ability.
+- The epilogue man, the schoolgirl character and Quin's name are the originals again.
+- Works together with Sky Blue Goblins 0.2: both carry the same event 0173.
+- Penelo stands up for the ending if she was knocked out.
+- Vaan's staff, rod and bow attacks show his knife swing instead of nothing.
+- The mission also gives a Cinquedea, which teaches Steal: Ability, since Vaan no longer brings it.
+- Penelo kneels when weak or knocked out, instead of a swing or a jiggling loop.
+
 ## 0.4 (2026-12-27)
 
 - The mission "Rare Blue Goblin" and the map Adventurer's Rest moved to their own mod,

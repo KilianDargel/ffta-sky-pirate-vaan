@@ -1,9 +1,0 @@
-{
- "schema": "ffta-text-1",
- "locale": "es",
- "table": "strings/story_names",
- "entries": {
-  "0097": "Vaan",
-  "0100": "Penelo"
- }
-}

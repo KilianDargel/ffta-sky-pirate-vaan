@@ -1,6 +1,32 @@
 {
  "schema": "ffta-animations-1",
  "actions": {
+  "03": {
+   "shows": "weak",
+   "front": [
+    {
+     "frame": 14,
+     "at": [
+      0,
+      8
+     ],
+     "time": 1
+    }
+   ],
+   "back": [
+    {
+     "frame": 15,
+     "at": [
+      0,
+      8
+     ],
+     "time": 1
+    }
+   ]
+  },
+  "05": {
+   "same_as": "03"
+  },
   "06": {
    "front": [
     {
